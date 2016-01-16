@@ -14,6 +14,7 @@
 
 * [[Hewlett-Packard]]
   * [[7220]]
+  * [[7580]]
 
 * [[Radio Shack]]
   * [[FP-215]]
