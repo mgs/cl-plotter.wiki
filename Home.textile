@@ -1,1 +1,3 @@
 Welcome to the cl-plotter wiki!
+
+[[Plotter Configuration]]
