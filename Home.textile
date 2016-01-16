@@ -1,11 +1,11 @@
 * Pen Plotter Wiki
 
-  * [[About This Wiki]]
+    * [[About This Wiki]]
 
-  * [[Plotter Configuration]]
+    * [[Plotter Configuration]]
 
-  * [[Plotter Device Database]]
+    * [[Plotter Device Database]]
 
-  * [[cl-plotter Related Pages]]
+    * [[cl-plotter Related Pages]]
 
-  * [[People]]
+    * [[People]]
