@@ -1,5 +1,11 @@
-Welcome to the cl-plotter wiki!
+Pen Plotter Wiki
+
+[[About This Wiki]]
 
 [[Plotter Configuration]]
 
 [[Plotter Device Database]]
+
+[[cl-plotter Related Pages]]
+
+[[People]]
