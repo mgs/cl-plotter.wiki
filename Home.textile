@@ -1,6 +1,6 @@
 Pen Plotter Wiki
 
-  [[About This Wiki]]
+    [[About This Wiki]]
 
 [[Plotter Configuration]]
 
