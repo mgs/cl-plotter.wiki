@@ -22,7 +22,7 @@
   * [[1520]]
 
 * Others
-  * Hektor (Jurg Lehni)
-  * PolarGraph (?)
-  * [[Makeblock X-Y Plotter Kit (Makeblock.cc)]]
-  * waterColorBot (?)
+  * [[Hektor]]
+  * [[PolarGraph]]
+  * [[Makeblock X-Y Plotter Kit]]
+  * [[waterColorBot]]
