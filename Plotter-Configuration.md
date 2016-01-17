@@ -5,4 +5,4 @@
   * Check to make sure the DIP switches on the plotter are set to be identical to the settings on your computer.
   * Settings can be found on the [[Plotter Device Database]] page associated with the pen plotter you are using.
   * Once you've found the device you can test plotter communication by issuing commands via the terminal:
-  * @echo "COMMANDS" > /dev/usbserial@
+  * `echo "COMMANDS" > /dev/usbserial`
