@@ -1,4 +1,5 @@
 * [[About This Wiki]]
+* [[Command Reference]]
 * [[Plotter Configuration]]
 * [[Plotter Device Database]]
 * [[cl-plotter Related Pages]]
