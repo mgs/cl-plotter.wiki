@@ -1,11 +1,11 @@
 * HPGL Pen Plotters
-** HP 7220C (Windows NT only)
-** HP ColorPro, HP 7470, HP 7475A, HP 7550A 
-** HP DraftPro (7570A), HP DraftPro DXL (7575A), HP DraftPro EXL (7576A) 
-** HP 7580A, HP 7580B, HP 7585A, HP 7585B, HP 7586B 
-** HP DraftMaster I (7595A), HP DraftMaster II (7596A) 
-** IOLINE LP 3700, IOLINE LP 4000
-** Generic HPGL plotter driver supports Hewlett Packard, Océ, Calcomp, Mutoh, Graphtec, Summagraphics, IOLINE, ENCAD, Benson, Schlumberger, Aristo, Zünd and most other HPGL devices.
+- HP 7220C (Windows NT only)
+- HP ColorPro, HP 7470, HP 7475A, HP 7550A 
+- HP DraftPro (7570A), HP DraftPro DXL (7575A), HP DraftPro EXL (7576A) 
+- HP 7580A, HP 7580B, HP 7585A, HP 7585B, HP 7586B 
+- HP DraftMaster I (7595A), HP DraftMaster II (7596A) 
+- IOLINE LP 3700, IOLINE LP 4000
+- Generic HPGL plotter driver supports Hewlett Packard, Océ, Calcomp, Mutoh, Graphtec, Summagraphics, IOLINE, ENCAD, Benson, Schlumberger, Aristo, Zünd and most other HPGL devices.
 
 * DMPL Pen Plotters
 ** Generic DMPL plotter driver works with Houston Instruments, IOLINE, and most other DMPL devices.
