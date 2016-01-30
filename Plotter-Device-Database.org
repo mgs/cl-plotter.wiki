@@ -60,11 +60,10 @@ Inkjet Plotters
 - ENCAD CadJet 2 
 - ENCAD NovaJet II, NovaJet III, NovaJet 4, NovaJet Pro-36, NovaJet Pro-50 
 - Xerox 2230ij, Xerox 2240ij 
-*	Calcomp TechJets
-*	Océ 90xx
-*	Generic Raster Plotter for any device that supports HP-RTL and HP-GL/2 languages
+-	Calcomp TechJets
+-	Océ 90xx
+-	Generic Raster Plotter for any device that supports HP-RTL and HP-GL/2 languages
 
-Electrostatic Plotters 
-
-*	HP 7600 Model 240D and E, 250, 255, 355 
-*	Numonics Design Partner 9000 
+* Electrostatic Plotters 
+- HP 7600 Model 240D and E, 250, 255, 355 
+- Numonics Design Partner 9000 
