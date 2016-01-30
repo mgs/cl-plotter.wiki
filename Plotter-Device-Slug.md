@@ -1,0 +1,19 @@
+- Plotter Dimensions
+-- Physical Dimensions
+-- Plotting Dimensions
+- Paper Handling Style
+-- flatbed
+-- gritwheel
+-- roll-feed
+-- sheet-feed
+- Driver Files
+- Input/Output Interfaces
+- Pen Holding Capacity
+- Accepted Pen Types (xerographic? electrostatic? inkjet plotters?)
+- Graphics Languages
+- Service Manual Scan
+- User Manual Scan
+- quirks (like the Roland bloody power supply …)
+- Step resolution(s) / Accuracy
+- Pen Speeds (Range)
+- Pen Pressure (Range in some cases)
